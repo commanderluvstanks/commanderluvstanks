@@ -3,8 +3,8 @@
 ---
 
 
-<p align="center">${\textsf{\color{#baff8c}  klaus / ky / commander / pup }}$
-    <p align="center">${\textsf{\color{#90ee80} we use we / pup / he / them. only she if stated }}$
+<p align="center">${\textsf{\color{#baff8c}  кℓαυѕ / ку / ¢σммαη∂єя / ρυρ }}$
+    <p align="center">${\textsf{\color{#90ee80}  ωє υѕє ωє / ρυρ / нє / тнєм. σηℓу ѕнє ιƒ ѕтαтє∂ }}$
       
 <p align="center">${\textsf{\color{#55db93}    flags in pfp: agender, commanderlexic, aromantic, asexual, and pupwife  }}$
 
