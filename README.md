@@ -9,9 +9,9 @@
 <p align="center">${\textsf{\color{#55db93}    flags in pfp: agender, commanderlexic, aromantic, asexual, and pupwife  }}$
 
 <p align="center">${\textsf{\color{#36ced3}    yes, we are a CAESARIST AND BONAPARTIST AND COMPLETELY SUPPORT THEM. }}$
+    <p align="center">${\textsf{\color{#019dd6}    huge history geek! we will literally only talk about history.}}$
     <p align="center">${\textsf{\color{#36ced3}    INTJ-T , HELLENISTIC! SON OF HERMES . }}$
         ---
-        align="center">${\textsf{\color{#019dd6}    huge history geek! we will literally only talk about history.}}$
         <details>
 <summary> boundaries </summary>
 
