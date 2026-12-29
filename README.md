@@ -11,9 +11,6 @@
 <p align="center">${\textsf{\color{#36ced3}    yes, we are a CAESARIST AND BONAPARTIST AND COMPLETELY SUPPORT THEM. }}$
     <p align="center">${\textsf{\color{#019dd6}    huge history geek! we will literally only talk about history.}}$
     <p align="center">${\textsf{\color{#36ced3}    INTJ-T , HELLENISTIC! SON OF HERMES . }}$
-      
-        ---
-        
         <details>
 <summary> boundaries </summary>
 
@@ -31,6 +28,7 @@ do NOT make jokes about the holocaust or Hitler. it makes us extremely uncomfort
 nazis, maga, racists, homophobics/transphobics, harassers of any kind, antis, communists, ableists, antisemitics, people with god complex . ok maybe im being a bit of a hypocrite here, but ignore that. if you make jokes about Diddy/epstein/etc. I dont really care, and block whoever. TWO TIME DOUBLES. TWO TIME DOUBLES. TWO TIME DOUBLES. TWO TIME DOUBLES. I block every single Two Time pony I see. it makes Time uncomfortable. 
 
 </details>
+---
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=313qj2cj2knqmncnaljqlnyof4ua&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&mode=light&bar_color=53b14f&bar_color_cover=false">
