@@ -1,5 +1,5 @@
 <img width="1024" height="768" alt="image" src="https://media.discordapp.net/attachments/1506347329823838412/1577069050339664054/IMG_20261130_160846.png?ex=6b0f3782&is=6b0de602&hm=6b3dcfdeb37712dc59bcd4b2c7d2ef2ae6a4b78815d158d3c13c15c7a5c242b2&format=webp&quality=lossless" />
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&letterSpacing=3&pause=1000&color=68C22B9A&width=435&lines=Will+you+love+me+forever%3F)](https://git.io/typing-svg)
+https://readme-typing-svg.demolab.com?font=Fira+Code&letterSpacing=3&pause=1000&color=68C22B9A&width=435&lines=Will+you+love+me+forever%3F)](https://git.io/typing-svg)
 
 <p align="center">${\textsf{\color{#DC143C}   klaus / Puppy / Pup }}$
 
