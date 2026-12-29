@@ -20,3 +20,10 @@ NAZIS DNI NAZIS DNI NAZIS DNI. I can not stress it enough about how much I HATE 
 do NOT make jokes about the holocaust or Hitler. it makes us extremely uncomfortable and potentially aggressive. we have low toleration due to understand the depth of the situation.
 
 </details>
+
+<details>
+<summary>DNI</summary>
+
+nazis, maga, racists, homophobics, harassed, antis, communists, ableists, antisemitics, people with god complex . ok maybe im being a bit of a hypocrite here, but ignore that. if you make jokes about Diddy/epstein/etc. I dont really care, and block whoever. TWO TIME DOUBLES. TWO TIME DOUBLES. TWO TIME DOUBLES. TWO TIME DOUBLES. I block every single Two Time pony I see. it makes Time uncomfortable. 
+
+</details>
