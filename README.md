@@ -29,7 +29,7 @@ we are extremely uncomfortable being ωє αяє єχтяємєℓу υη¢σм�
 
 </details>
 ---
-<p align="center">${\textsf{\color{#55db93}  нανє ƒυη ѕтαℓкιηg му мυѕι¢  }$
+<p align="center">${\textsf{\color{#55db93}  нανє ƒυη ѕтαℓкιηg му мυѕι¢  }}$
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=313qj2cj2knqmncnaljqlnyof4ua&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&mode=light&bar_color=53b14f&bar_color_cover=false">
