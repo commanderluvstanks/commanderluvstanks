@@ -1,4 +1,4 @@
-<img width="800" height="593" alt="image" src="https://media1.tenor.com/m/zmxLcfGVWVQAAAAC/eric-cartman-cartman.gif" />
+<img width="800" height="593" alt="image" src="https://media1.tenor.com/m/uTpQq3Mf5acAAAAC/south-park-kyman.gif" />
 
 ---
 
