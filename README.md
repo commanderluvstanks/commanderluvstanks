@@ -11,7 +11,7 @@
 <p align="center">${\textsf{\color{#36ced3}   уєѕ, ωє αяє α ¢αєѕαяιѕт αη∂ вσηαραятιѕт αη∂ ¢σмρℓєтєℓу ѕυρρσят тнєм. }}$
     <p align="center">${\textsf{\color{#019dd6}    нυgє нιѕтσяу gєєк! ωє ωιℓℓ ℓιтєяαℓℓу σηℓу тαℓк αвσυт нιѕтσяу.}}$
     <p align="center">${\textsf{\color{#36ced3}    ιηтנ-т , нєℓℓєηιѕтι¢! ѕση σƒ нєямєѕ . }}$
-        align="center">${\textsf{\color{#55db93}  ωє ¢αη вє¢σмє ∂єρєη∂єηт ση ƒяιєη∂ѕ ωнєη ¢ℓσѕє, ιωуσ¢. }}$
+        <p align="center">${\textsf{\color{#55db93}  ωє ¢αη вє¢σмє ∂єρєη∂єηт ση ƒяιєη∂ѕ ωнєη ¢ℓσѕє, ιωуσ¢. }}$
         <details>
 <summary> boundaries </summary>
 
